@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>ЭЦП Токен для Mac · Apple Silicon и Intel</title>
+    <link>https://ravelin-ai.ru/digital-signature/</link>
+    <description>Обновления приложения для macOS</description>
+    <language>ru</language>
+    <item>
+      <title>ЭЦП Токен 0.2.10 для Mac · Apple Silicon и Intel</title>
+      <pubDate>Sat, 26 Dec 2026 22:18:54 GMT</pubDate>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>0.2.10</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description>Один установщик для Apple Silicon и Intel. Приложение прошло нотарификацию Apple.</description>
+      <enclosure url="https://github.com/ivaschru/ecp-token/releases/download/macos-v0.2.10/EcpToken-Mac-Universal-0.2.10.dmg" sparkle:edSignature="KzvWE+a51WrMcAglHO9b4IyL0LEmlBvC+4J/uYb5jiBBgv10i5ORKrha8WMizkvk7IneCeWhxTQ55et1q4qAAg==" length="16362367" type="application/octet-stream"></enclosure>
+    </item>
+  </channel>
+</rss><!-- sparkle-signatures:
+edSignature: aJkCpfgFBO94Tai86MI+HvJgfAjvXwAVlXbk0kwRrYoqyK2Cm5PnrX03mfu0kWUDwNiUjF2NbZR9wg4gxHSPAw==
+length: 1466
+-->
