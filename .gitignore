@@ -1,0 +1,39 @@
+# Сборки, локальные настройки и результаты тестов на всех платформах.
+.DS_Store
+**/__pycache__/
+*.pyc
+*.xcuserstate
+xcuserdata/
+DerivedData/
+*.xcarchive/
+*.ipa
+*.app/
+*.dmg
+*.dSYM/
+**/bin/
+**/obj/
+.vs/
+.idea/
+*.user
+*.suo
+*.nupkg
+*.exe
+*.log
+.env
+.env.*
+# Зависимости поставщика загружают сценарии prepare.sh.
+clients/Podpis/Vendor/
+clients/Android/vendor/
+# Подписи дистрибутивов и реальные пользовательские документы остаются локальными.
+*.p8
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.mobileprovision
+*.key
+*.sig
+
+AGENTS.md
+AGENTS.override.md
+CLAUDE.md

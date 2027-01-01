@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>EcpToken.Program</StartupObject>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Version>0.1.7</Version>
+    <AssemblyName>EcpToken</AssemblyName>
+    <Product>ЭЦП Токен</Product>
+    <Company>ООО «Равелин ИИ»</Company>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <PackageReference Include="Pkcs11Interop" Version="5.3.0" />
+    <PackageReference Include="BouncyCastle.Cryptography" Version="2.7.0" />
+    <PackageReference Include="Velopack" Version="1.2.161" />
+    <Resource Include="../Podpis/App/Assets.xcassets/AppIcon.appiconset/Token.png" Link="Token.png" />
+    <!-- Не загружаем данные из сети во время сборки. Если общий комплект
+         Apple подготовлен, берём только два УЦ и их полные списки. -->
+    <Content Include="../Podpis/Vendor/Trust/root.crt;../Podpis/Vendor/Trust/fns.crt;../Podpis/Vendor/Trust/root.crl;../Podpis/Vendor/Trust/fns.crl"
+             Condition="Exists('../Podpis/Vendor/Trust/root.crt') And Exists('../Podpis/Vendor/Trust/fns.crt') And Exists('../Podpis/Vendor/Trust/root.crl') And Exists('../Podpis/Vendor/Trust/fns.crl')"
+             Link="Trust/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest"/>
+    <Compile Remove="Tests/**/*.cs;Pack/**/*.cs" />
+  </ItemGroup>
+</Project>

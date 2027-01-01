@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "ЭЦП Токен";
+"NFCReaderUsageDescription" = "Піднесіть Рутокен до iPhone, щоб прочитати дані й сертифікати, підписати файл або змінити PIN користувача.";
+"NSFaceIDUsageDescription" = "Підтвердьте підписання, щоб використати збережений PIN Рутокена.";

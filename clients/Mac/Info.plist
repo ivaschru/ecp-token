@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>ЭЦП Токен</string>
+<key>CFBundleDisplayName</key><string>ЭЦП Токен</string>
+<key>CFBundleIdentifier</key><string>ru.ravelin-ai.ecptoken.mac</string>
+<key>CFBundleExecutable</key><string>TokenMac</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleIconFile</key><string>Token.icns</string>
+<key>CFBundleVersion</key><string>13</string>
+<key>CFBundleShortVersionString</key><string>0.2.10</string>
+<key>CFBundleDevelopmentRegion</key><string>ru</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSPrincipalClass</key><string>NSApplication</string>
+<!-- Только два публичных адреса CRL. Для документов нет сетевого API.
+     Клиент отказывается от переадресации и проверяет подписи УЦ локально. -->
+<key>NSAppTransportSecurity</key><dict><key>NSExceptionDomains</key><dict>
+<key>pki.tax.gov.ru</key><dict><key>NSExceptionAllowsInsecureHTTPLoads</key><true/></dict>
+<key>crl.gosuslugi.ru</key><dict><key>NSExceptionAllowsInsecureHTTPLoads</key><true/></dict>
+</dict></dict>
+<key>CFBundleDocumentTypes</key><array><dict>
+<key>CFBundleTypeName</key><string>Файл для подписи или проверки</string>
+<key>CFBundleTypeRole</key><string>Viewer</string>
+<key>LSHandlerRank</key><string>Alternate</string>
+<key>LSItemContentTypes</key><array><string>public.data</string></array>
+</dict></array>
+<key>SUFeedURL</key><string>https://ravelin-ai.ru/digital-signature/mac/appcast.xml</string>
+<key>SUPublicEDKey</key><string>59hVd/6GH5yXwM29Kc8XvoitxsCqP03XPhChhge9MQE=</string>
+<key>SUEnableAutomaticChecks</key><true/>
+<key>SUAllowsAutomaticUpdates</key><true/>
+<key>SUVerifyUpdateBeforeExtraction</key><true/>
+<key>SURequireSignedFeed</key><true/>
+<!-- Даже при долгой недоступности первого канала используем только подписанную ленту. -->
+<key>SUSignedFeedFailureExpirationInterval</key><real>0</real>
+<key>SUEnableSystemProfiling</key><false/>
+</dict></plist>
